@@ -1,0 +1,54 @@
+# depslib dependency file v1.0
+1766937309 source:d:\kuliah\semester 3\std\tubes-std\tubes-std\main.cpp
+	"node.h"
+
+1764218986 source:c:\users\syams\onedrive\documents\kuliah\std tp\tubes-std-main\tubes-std-main\main.cpp
+	<iostream>
+	"node.h"
+	"initData.h"
+
+1764769673 c:\users\syams\onedrive\documents\kuliah\std tp\tubes-std-main\tubes-std-main\node.h
+	<iostream>
+	<vector>
+
+1764218986 c:\users\syams\onedrive\documents\kuliah\std tp\tubes-std-main\tubes-std-main\initdata.h
+	"node.h"
+
+1764218986 source:c:\users\syams\onedrive\documents\kuliah\std tp\tubes-std-main\tubes-std-main\initdata.cpp
+	"initData.h"
+
+1764218986 source:c:\users\syams\onedrive\documents\github\tubes-std\initdata.cpp
+	"initData.h"
+
+1764218986 c:\users\syams\onedrive\documents\github\tubes-std\initdata.h
+	"node.h"
+
+1764830180 c:\users\syams\onedrive\documents\github\tubes-std\node.h
+	<iostream>
+	<vector>
+
+1764218986 source:c:\users\syams\onedrive\documents\github\tubes-std\main.cpp
+	<iostream>
+	"node.h"
+	"initData.h"
+
+1766923946 source:d:\kuliah\semester 3\std\tubes-std\tubes-std\initdata.cpp
+	"initData.h"
+
+1765702790 d:\kuliah\semester 3\std\tubes-std\tubes-std\initdata.h
+	"node.h"
+
+1766937669 d:\kuliah\semester 3\std\tubes-std\tubes-std\node.h
+	<iostream>
+	<vector>
+
+1766938811 source:d:\kuliah\semester 3\std\tubes-std\tubes-std\node.cpp
+	"node.h"
+	<iostream>
+
+1766938858 source:d:\kuliah\semester 3\std\tubes-std\tubes-std\util.cpp
+	<iostream>
+	<limits>
+	<string>
+	"node.h"
+
